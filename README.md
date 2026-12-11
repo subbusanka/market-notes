@@ -6,4 +6,4 @@ Each note records what the company sells, how it positions itself, what it says 
 
 | Company | Note | Read on |
 | --- | --- | --- |
-| WALT AI | [companies/walt/overview.md](companies/walt.md) | 2026-12-11 |
+| WALT AI | [overview](companies/walt/overview.md), [pages](companies/walt/pages.md), [Antara gaps](companies/walt/antara-gaps.md) | 2026-12-11 |
