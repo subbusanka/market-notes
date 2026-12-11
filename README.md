@@ -1,11 +1,13 @@
 # market-notes
 
-Private notes on companies and products in the same space as Antara. One folder per company in `companies/`.
+Private notes on companies and products in the same space as Antara.
 
-The file `landscape.md` lists other companies in the space, grouped by how close they are to Antara.
+- `digests/`: one dated digest per research session, with findings and what they mean for Antara.
+- `companies/`: one folder per company, each with an overview. WALT also has page-by-page notes and a note on Antara's gaps.
+- `landscape.md`: index of all companies, grouped by closeness to Antara.
 
-Each note records what the company sells, how it positions itself, what it says about technology and deployment, what it does not say, and how it differs from Antara. Every note lists its sources and the date it was read.
+Every note lists its sources and the date it was read.
 
-| Company | Note | Read on |
-| --- | --- | --- |
-| WALT AI | [overview](companies/walt/overview.md), [pages](companies/walt/pages.md), [Antara gaps](companies/walt/antara-gaps.md) | 2026-12-11 |
+| Digest | Summary |
+| --- | --- |
+| [2026-12-11 agentic data engineering](digests/2026-12-11-agentic-data-engineering.md) | WALT and the wider field of agentic data engineering. |
